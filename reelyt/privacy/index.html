@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Reelyt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            --max-width: 800px;
+            --bg: #ffffff;
+            --text: #1f2937;
+            --accent: #2563eb;
+            --secondary: #6b7280;
+            --border: #e5e7eb;
+            --surface: #f9fafb;
+            --heading: #111827;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #030712;
+                --text: #d1d5db;
+                --accent: #60a5fa;
+                --secondary: #9ca3af;
+                --border: #1f2937;
+                --surface: #111827;
+                --heading: #f9fafb;
+            }
+        }
+
+        body {
+            font-family: var(--font-family);
+            line-height: 1.625;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        header {
+            margin-bottom: 4rem;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 800;
+            margin: 0 0 0.5rem;
+            letter-spacing: -0.04em;
+            color: var(--heading);
+        }
+
+        .effective-date {
+            font-size: 0.875rem;
+            color: var(--secondary);
+            font-weight: 500;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: var(--border);
+            margin: 3rem 0;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 0 1.25rem;
+            letter-spacing: -0.02em;
+            color: var(--heading);
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+        }
+
+        h3 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin: 2rem 0 1rem;
+            color: var(--heading);
+        }
+
+        p {
+            margin: 1rem 0;
+        }
+
+        ul {
+            padding-left: 1.25rem;
+            margin: 1.25rem 0;
+            list-style-type: none;
+        }
+
+        li {
+            margin-bottom: 0.75rem;
+            position: relative;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: -1.25rem;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        strong {
+            color: var(--heading);
+            font-weight: 600;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .contact-info {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        .contact-info strong {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.875rem;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 0.75rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            font-weight: 700;
+            color: var(--heading);
+            background: var(--surface);
+        }
+
+        footer {
+            margin-top: 6rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--secondary);
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 2rem 1rem;
+            }
+            header {
+                margin-bottom: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="logo">Reelyt</span>
+            <h1>Privacy Policy</h1>
+            <p class="effective-date">Last Updated: April 2026</p>
+        </header>
+
+        <section id="scope-and-role">
+            <h2>1. Scope and Role</h2>
+            <p>Reelyt (“we”, “our”, or “us”) operates an AI-powered content generation platform with structured outputs and a credit-based billing system.</p>
+            <p>This Privacy Policy governs how data is collected, processed, stored, and shared when you use the platform.</p>
+            <p>We act as a data controller for account and usage data, and a data processor for content you submit for generation.</p>
+        </section>
+
+        <hr>
+
+        <section id="data-categories">
+            <h2>2. Data Categories We Collect</h2>
+            
+            <h3>2.1 Account & Identity Data</h3>
+            <ul>
+                <li>Email address</li>
+                <li>Authentication credentials (hashed)</li>
+                <li>Account identifiers</li>
+            </ul>
+
+            <h3>2.2 Billing & Transaction Data</h3>
+            <ul>
+                <li>Credit purchases and balances</li>
+                <li>Transaction metadata (amount, timestamps, status)</li>
+                <li>Payment provider references (we do not store full card details)</li>
+            </ul>
+
+            <h3>2.3 Content Data</h3>
+            <ul>
+                <li>Input prompts and structured instructions</li>
+                <li>Section-level generation inputs</li>
+                <li>AI-generated outputs</li>
+                <li>Regeneration history per section</li>
+            </ul>
+
+            <h3>2.4 Usage & Telemetry Data</h3>
+            <ul>
+                <li>Generation frequency and feature usage</li>
+                <li>Token consumption and credit usage patterns</li>
+                <li>Section-level interaction metrics</li>
+                <li>Error logs and system diagnostics</li>
+            </ul>
+
+            <h3>2.5 Technical Data</h3>
+            <ul>
+                <li>IP address</li>
+                <li>Device/browser metadata</li>
+                <li>Request headers and logs</li>
+            </ul>
+        </section>
+
+        <section id="purpose-of-processing">
+            <h2>3. Purpose of Processing</h2>
+            <p>We process data strictly for the following purposes:</p>
+
+            <h3>3.1 Core Service Delivery</h3>
+            <ul>
+                <li>Execute AI generation requests</li>
+                <li>Return structured outputs</li>
+                <li>Enable section-based regeneration</li>
+            </ul>
+
+            <h3>3.2 Credit System Enforcement</h3>
+            <ul>
+                <li>Deduct credits per generation/regeneration</li>
+                <li>Prevent double-spend or credit manipulation</li>
+                <li>Audit usage for billing accuracy</li>
+            </ul>
+
+            <h3>3.3 System Optimization</h3>
+            <ul>
+                <li>Improve prompt templates and output consistency</li>
+                <li>Analyze section performance and regeneration behavior</li>
+                <li>Optimize token allocation and cost efficiency</li>
+            </ul>
+
+            <h3>3.4 Abuse Prevention & Security</h3>
+            <ul>
+                <li>Detect automated abuse, scraping, or prompt exploitation</li>
+                <li>Rate limiting and anomaly detection</li>
+                <li>Fraud prevention in billing flows</li>
+            </ul>
+
+            <h3>3.5 Communication</h3>
+            <ul>
+                <li>Service updates</li>
+                <li>Critical alerts (billing, outages, abuse flags)</li>
+            </ul>
+        </section>
+
+        <section id="ai-processing">
+            <h2>4. AI Processing & Third-Party Model Usage</h2>
+            <p>Reelyt integrates with third-party AI providers to generate content.</p>
+            <ul>
+                <li>Inputs you submit are transmitted to AI providers for processing</li>
+                <li>Outputs are returned and structured by our backend system</li>
+                <li>We apply controlled prompt orchestration to enforce consistency</li>
+            </ul>
+
+            <div class="card">
+                <strong>Important Constraints:</strong>
+                <ul>
+                    <li>We do not guarantee accuracy, originality, or fitness for purpose of AI outputs</li>
+                    <li>AI outputs may be similar across users due to model behavior</li>
+                    <li>You are responsible for reviewing and validating generated content</li>
+                </ul>
+            </div>
+
+            <p>We do not use your content to train our own models.</p>
+            <p>We may use anonymized and aggregated patterns (not raw identifiable content) to improve system performance.</p>
+        </section>
+
+        <section id="data-sharing">
+            <h2>5. Data Sharing</h2>
+            <p>We do not sell personal data. Period.</p>
+            <p>We share data only with strictly necessary processors:</p>
+
+            <h3>5.1 AI Providers</h3>
+            <p>For content generation. Data shared: prompts + structured inputs.</p>
+
+            <h3>5.2 Payment Processors</h3>
+            <p>For handling transactions. Data shared: transaction metadata.</p>
+
+            <h3>5.3 Infrastructure Providers</h3>
+            <p>Hosting, storage, logging, analytics.</p>
+
+            <h3>5.4 Legal & Compliance</h3>
+            <p>We may disclose data if required:</p>
+            <ul>
+                <li>By law or legal process</li>
+                <li>To enforce our Terms</li>
+                <li>To prevent fraud or harm</li>
+            </ul>
+        </section>
+
+        <section id="retention-policy">
+            <h2>6. Data Retention Policy</h2>
+            <p>We retain data based on operational necessity:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Retention</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Account data</td>
+                        <td>Until account deletion</td>
+                    </tr>
+                    <tr>
+                        <td>Billing records</td>
+                        <td>Minimum required by law</td>
+                    </tr>
+                    <tr>
+                        <td>Content data</td>
+                        <td>Retained for regeneration + history</td>
+                    </tr>
+                    <tr>
+                        <td>Logs & telemetry</td>
+                        <td>Rotated periodically</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>We reserve the right to delete or anonymize inactive accounts and associated data.</p>
+        </section>
+
+        <section id="security-measures">
+            <h2>7. Security Measures</h2>
+            <p>We implement layered safeguards:</p>
+            <ul>
+                <li>Backend-controlled prompt injection (prevents user-side manipulation)</li>
+                <li>Credit validation and atomic transaction handling</li>
+                <li>Rate limiting and abuse detection</li>
+                <li>Secure API access patterns</li>
+            </ul>
+            <p>That said, no system is invulnerable. You use the platform at your own risk.</p>
+        </section>
+
+        <section id="user-rights">
+            <h2>8. User Rights</h2>
+            <p>You may request to:</p>
+            <ul>
+                <li>Access your stored data</li>
+                <li>Delete your account and associated data</li>
+                <li>Correct inaccurate information</li>
+            </ul>
+            <p>Requests are subject to:</p>
+            <ul>
+                <li>Identity verification</li>
+                <li>Legal and billing retention constraints</li>
+            </ul>
+        </section>
+
+        <section id="ownership">
+            <h2>9. Data Ownership & Responsibility</h2>
+            <p>You retain ownership of:</p>
+            <ul>
+                <li>Your input content</li>
+                <li>Generated outputs</li>
+            </ul>
+            <p>However:</p>
+            <ul>
+                <li>You grant us a limited license to process this data to operate the service</li>
+                <li>You are solely responsible for how you use generated content</li>
+            </ul>
+            <p>We are not liable for:</p>
+            <ul>
+                <li>Copyright issues arising from generated content</li>
+                <li>Misuse of outputs</li>
+                <li>Decisions made based on AI-generated material</li>
+            </ul>
+        </section>
+
+        <section id="international-transfers">
+            <h2>10. International Data Transfers</h2>
+            <p>Your data may be processed on servers outside your country.</p>
+            <p>By using Reelyt, you consent to such transfers.</p>
+        </section>
+
+        <section id="children">
+            <h2>11. Children’s Privacy</h2>
+            <p>Reelyt is not intended for users under 13. Accounts found violating this may be terminated.</p>
+        </section>
+
+        <section id="updates">
+            <h2>12. Policy Updates</h2>
+            <p>We may update this policy at any time. Material changes will be communicated via platform notifications or email (if applicable).</p>
+            <p>Continued use = acceptance of updated terms.</p>
+        </section>
+
+        <section id="contact">
+            <h2>13. Contact</h2>
+            <div class="contact-info">
+                <p>If you have any questions or concerns, you can contact us at:</p>
+                <p><strong>Email: hello@hixistudio.com</strong></p>
+                <p><strong>Company: Hixi Studio</strong></p>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 Hixi Studio. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms and Conditions - Reelyt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            --max-width: 800px;
+            --bg: #ffffff;
+            --text: #1f2937;
+            --accent: #2563eb;
+            --secondary: #6b7280;
+            --border: #e5e7eb;
+            --surface: #f9fafb;
+            --heading: #111827;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #030712;
+                --text: #d1d5db;
+                --accent: #60a5fa;
+                --secondary: #9ca3af;
+                --border: #1f2937;
+                --surface: #111827;
+                --heading: #f9fafb;
+            }
+        }
+
+        body {
+            font-family: var(--font-family);
+            line-height: 1.625;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        header {
+            margin-bottom: 4rem;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 800;
+            margin: 0 0 0.5rem;
+            letter-spacing: -0.04em;
+            color: var(--heading);
+        }
+
+        .effective-date {
+            font-size: 0.875rem;
+            color: var(--secondary);
+            font-weight: 500;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: var(--border);
+            margin: 3rem 0;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 0 1.25rem;
+            letter-spacing: -0.02em;
+            color: var(--heading);
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+        }
+
+        h3 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin: 2rem 0 1rem;
+            color: var(--heading);
+        }
+
+        p {
+            margin: 1rem 0;
+        }
+
+        ul {
+            padding-left: 1.25rem;
+            margin: 1.25rem 0;
+            list-style-type: none;
+        }
+
+        li {
+            margin-bottom: 0.75rem;
+            position: relative;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: -1.25rem;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        strong {
+            color: var(--heading);
+            font-weight: 600;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .contact-info {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        .contact-info strong {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            margin-top: 6rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--secondary);
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 2rem 1rem;
+            }
+            header {
+                margin-bottom: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="logo">Reelyt</span>
+            <h1>Terms and Conditions</h1>
+            <p class="effective-date">Last Updated: April 2026</p>
+        </header>
+
+        <section id="agreement">
+            <h2>1. Agreement to Terms</h2>
+            <p>By accessing or using Reelyt (“the Platform”), you agree to be bound by these Terms. If you do not agree, do not use the Platform.</p>
+        </section>
+
+        <hr>
+
+        <section id="service-description">
+            <h2>2. Description of Service</h2>
+            <p>Reelyt provides AI-powered content generation with:</p>
+            <ul>
+                <li>Structured outputs</li>
+                <li>Section-based regeneration</li>
+                <li>Credit-based usage system</li>
+            </ul>
+            <p>We reserve the right to modify, suspend, or discontinue any part of the service at any time without liability.</p>
+        </section>
+
+        <section id="account-responsibility">
+            <h2>3. Account Responsibility</h2>
+            <p>You are responsible for:</p>
+            <ul>
+                <li>Maintaining account security</li>
+                <li>All activity under your account</li>
+                <li>Ensuring your information is accurate</li>
+            </ul>
+            <p>We may suspend or terminate accounts at our sole discretion, especially in cases of abuse or suspicious activity.</p>
+        </section>
+
+        <section id="credit-system">
+            <h2>4. Credit System (Core Billing Model)</h2>
+            
+            <h3>4.1 Nature of Credits</h3>
+            <ul>
+                <li>Credits are non-cash, non-transferable, non-refundable digital units</li>
+                <li>Credits have no monetary value outside the Platform</li>
+            </ul>
+
+            <h3>4.2 Credit Usage</h3>
+            <ul>
+                <li>Credits are deducted per generation or regeneration</li>
+                <li>Section-level regeneration consumes credits independently</li>
+                <li>Credit costs may vary based on system optimization or feature changes</li>
+            </ul>
+
+            <h3>4.3 No Refund Policy</h3>
+            <div class="card">
+                <p><strong>All purchases are final.</strong> You will not receive refunds for:</p>
+                <ul>
+                    <li>Unused credits</li>
+                    <li>Accidental usage</li>
+                    <li>Dissatisfaction with AI outputs</li>
+                </ul>
+                <p>Exceptions are granted only at our sole discretion.</p>
+            </div>
+
+            <h3>4.4 Expiration & Adjustment</h3>
+            <p>We reserve the right to:</p>
+            <ul>
+                <li>Introduce expiration policies</li>
+                <li>Adjust credit pricing or consumption rates</li>
+                <li>Correct billing errors retroactively</li>
+            </ul>
+        </section>
+
+        <section id="ai-disclaimer">
+            <h2>5. AI Output Disclaimer</h2>
+            <p>Reelyt uses AI models to generate content. You acknowledge:</p>
+            <ul>
+                <li>Outputs may be inaccurate, incomplete, or repetitive</li>
+                <li>Outputs are generated probabilistically, not deterministically</li>
+                <li>Similar outputs may be generated for different users</li>
+            </ul>
+            <p>We do not guarantee accuracy, originality, or fitness for any purpose. You are fully responsible for reviewing and using generated content.</p>
+        </section>
+
+        <section id="acceptable-use">
+            <h2>6. Acceptable Use (Strict Enforcement)</h2>
+            <p>You agree NOT to:</p>
+            <ul>
+                <li>Attempt to reverse engineer or exploit the credit system</li>
+                <li>Automate excessive requests to bypass fair usage</li>
+                <li>Use scripts, bots, or scraping tools without permission</li>
+                <li>Attempt prompt injection or system manipulation</li>
+                <li>Abuse regeneration mechanics to extract disproportionate value</li>
+                <li>Use the platform for illegal, harmful, or deceptive purposes</li>
+            </ul>
+        </section>
+
+        <section id="enforcement">
+            <h2>7. Abuse Detection & Enforcement</h2>
+            <p>We actively monitor for credit exploitation patterns, abnormal generation frequency, systematic regeneration abuse, and API misuse or automation.</p>
+            <p>If detected, we may:</p>
+            <ul>
+                <li>Suspend or terminate your account immediately</li>
+                <li>Remove or reset credits</li>
+                <li>Block access without notice</li>
+                <li>Refuse future service</li>
+            </ul>
+            <p>No refunds will be issued in such cases.</p>
+        </section>
+
+        <section id="rate-limiting">
+            <h2>8. Fair Usage & Rate Limiting</h2>
+            <p>We reserve the right to apply rate limits, throttle requests, and restrict access to heavy users. This ensures platform stability and cost control.</p>
+        </section>
+
+        <section id="payments">
+            <h2>9. Payments & Pricing</h2>
+            <ul>
+                <li>Prices are subject to change at any time</li>
+                <li>Promotional credits may have separate rules</li>
+                <li>You are responsible for applicable taxes</li>
+            </ul>
+            <p>Failure of payment may result in suspension of access and loss of purchased credits (where applicable).</p>
+        </section>
+
+        <section id="intellectual-property">
+            <h2>10. Intellectual Property</h2>
+            <h3>10.1 Platform Ownership</h3>
+            <p>All rights to the Reelyt platform, including prompt systems, backend architecture, and generation structure remain our property.</p>
+
+            <h3>10.2 User Content</h3>
+            <p>You retain ownership of your inputs and outputs. However, you grant us a limited license to process and store content, and to improve system performance (in anonymized form).</p>
+        </section>
+
+        <section id="liability">
+            <h2>11. Limitation of Liability</h2>
+            <p>To the maximum extent permitted by law, Reelyt shall not be liable for loss of profits or revenue, business interruption, content inaccuracies, decisions made based on AI outputs, or loss of data or credits.</p>
+            <p>Our total liability shall not exceed the amount you paid in the last 30 days.</p>
+        </section>
+
+        <section id="availability">
+            <h2>12. Service Availability</h2>
+            <p>We do not guarantee continuous uptime, error-free operation, or immediate response times. Downtime, delays, or failures may occur.</p>
+        </section>
+
+        <section id="termination">
+            <h2>13. Termination</h2>
+            <p>We may terminate or suspend your account for violation of these Terms, for suspected abuse, or for any reason at our discretion. Upon termination, access is revoked and credits may be forfeited.</p>
+        </section>
+
+        <section id="changes">
+            <h2>14. Changes to Terms</h2>
+            <p>We may update these Terms at any time. Continued use of the platform constitutes acceptance of the updated Terms.</p>
+        </section>
+
+        <section id="governing-principle">
+            <h2>15. Governing Principle</h2>
+            <p>These Terms are designed to protect system integrity, prevent abuse, and sustain platform economics. Any attempt to undermine these principles will result in enforcement actions.</p>
+        </section>
+
+        <section id="contact">
+            <h2>16. Contact</h2>
+            <div class="contact-info">
+                <p>If you have questions about these Terms, contact us at:</p>
+                <p><strong>Email: hello@hixistudio.com</strong></p>
+                <p><strong>Company: Hixi Studio</strong></p>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 Hixi Studio. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
